@@ -2,7 +2,7 @@
   "projects": [
     {
       "id": "ecommerce-behavior-conversion-2019",
-      "title": "E-Commerce Purchase-Prediction & Conversion Funnel Analysis",
+      "title": "E-commerce Purchase Prediction Model",
       "year": 2026,
       "industry": "E-Commerce",
       "projectType": "Classification + Segmentation",
@@ -310,7 +310,7 @@
     },
     {
       "id": "advertising-revenue-sales-efficiency-2026",
-      "title": "Advertising Revenue & Sales Efficiency Growth Diagnostic",
+      "title": "Ad Revenue & Sales Performance Dashboard",
       "year": 2026,
       "industry": "Digital Advertising",
       "projectType": "Business Intelligence",
@@ -526,7 +526,7 @@
     },
     {
       "id": "creator-content-decision-dashboard-2026",
-      "title": "Creator Content Decision Dashboard",
+      "title": "YouTube Content Performance Dashboard",
       "year": 2026,
       "industry": "Media & Entertainment",
       "projectType": "Business Intelligence",
@@ -651,7 +651,7 @@
     },
     {
       "id": "subscriber-churn-retention-2026",
-      "title": "Subscriber Churn Early-Warning & LTV Segmentation",
+      "title": "Subscriber Churn Prediction Model",
       "year": 2026,
       "industry": "Subscription Media",
       "projectType": "Classification + Segmentation",
@@ -912,7 +912,7 @@
     },
     {
       "id": "streaming-engagement-dashboard",
-      "title": "Streaming Engagement: Four Sources, One Model",
+      "title": "Streaming Data Integration & Data Model",
       "year": 2026,
       "industry": "Media & Entertainment",
       "projectType": "Data Pipeline + Entity Resolution",
@@ -1115,7 +1115,7 @@
     },
     {
       "id": "ad-creative-performance-pipeline",
-      "title": "Ad Creative Performance Pipeline",
+      "title": "Automated Marketing Data Pipeline",
       "year": 2026,
       "industry": "Marketing",
       "projectType": "Data Pipeline",
@@ -1347,7 +1347,7 @@
     },
     {
       "id": "support-ticket-sentiment-tracker",
-      "title": "Support Triage: Which Conversations Are About to Go Bad",
+      "title": "Support Ticket Triage Model (NLP)",
       "year": 2026,
       "industry": "Customer Experience",
       "projectType": "Classification + Operational Analysis",
@@ -1559,7 +1559,7 @@
     },
     {
       "id": "launch-sentiment-helldivers-2024",
-      "title": "Launch Sentiment: What Turned, and How Early It Showed",
+      "title": "Game Launch Review Sentiment Analysis",
       "year": 2026,
       "industry": "Gaming",
       "projectType": "NLP Analysis",
@@ -1790,7 +1790,7 @@
     },
     {
       "id": "steam-f2p-vs-paid-engagement-2026",
-      "title": "F2P vs Paid: Pricing and Engagement on Steam",
+      "title": "Game Pricing vs Player Engagement Study",
       "year": 2026,
       "industry": "Gaming",
       "projectType": "Statistical Analysis",
