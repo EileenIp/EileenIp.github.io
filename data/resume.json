@@ -867,7 +867,7 @@
     },
     {
       "id": "e-commerce-purchase-prediction-and-conversion-funnel-analysis-report",
-      "title": "E-commerce Purchase-Prediction & Conversion Funnel Analysis Report",
+      "title": "E-commerce Purchase Prediction Model",
       "tools": [
         "Python"
       ],
@@ -899,7 +899,7 @@
     },
     {
       "id": "advertising-revenue-and-sales-efficiency-growth-diagnostic",
-      "title": "Advertising Revenue & Sales Efficiency Growth Diagnostic",
+      "title": "Ad Revenue & Sales Performance Dashboard",
       "tools": [
         "Power BI",
         "SQL Server",
@@ -926,7 +926,7 @@
     },
     {
       "id": "creator-content-decision-dashboard",
-      "title": "Creator Content Decision Dashboard",
+      "title": "YouTube Content Performance Dashboard",
       "tools": [
         "Tableau",
         "Excel"
@@ -990,7 +990,7 @@
     },
     {
       "id": "f2p-vs-paid-pricing-and-engagement-on-steam",
-      "title": "F2P vs Paid: Pricing and Engagement on Steam",
+      "title": "Game Pricing vs Player Engagement Study",
       "tools": [
         "Python",
         "pandas",
